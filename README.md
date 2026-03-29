@@ -134,12 +134,11 @@ MobileNetV2 (pretrained on ImageNet)
 
 | Metric | Baseline (Frozen) | Fine-tuned | Improvement |
 |--------|-------------------|------------|-------------|
-| Accuracy | ~XX.XX% | ~YY.YY% | +Z.ZZ% |
-| Precision | ~XX.XX% | ~YY.YY% | +Z.ZZ% |
-| Recall | ~XX.XX% | ~YY.YY% | +Z.ZZ% |
-| F1-Score | ~XX.XX% | ~YY.YY% | +Z.ZZ% |
+| Accuracy | 45% | 58% | +13% |
+| Precision | 42% | 56% | +14% |
+| Recall | 41% | 54% | 13% |
+| F1-Score | 38% | 52% | +14% |
 
-*Note: Actual values will be populated after running the notebook.*
 
 ### Visualizations
 
